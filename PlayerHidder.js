@@ -1,5 +1,6 @@
 // PlayerHidder.js
 document.addEventListener('DOMContentLoaded', function() {
+    console.log('PlayerHidder.js loaded');
     const selector = '#map-container > div > div:nth-child(2)';
 
     function hideDiv() {
