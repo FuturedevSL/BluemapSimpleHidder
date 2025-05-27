@@ -19,6 +19,6 @@
     hideDiv();
 
 
-    window['abrete-sesamo'] = showDiv;
-    window['cierrate-sesamo'] = hideDiv;
+    window['abrete_sesamo'] = showDiv;
+    window['cierrate_sesamo'] = hideDiv;
 })();
